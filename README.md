@@ -32,3 +32,14 @@ Connect any MCP-compatible AI client directly to `https://vendorparity.com/mcp` 
 
 ## License
 Code: MIT. Benchmark dataset (`data/2026-ccaas-mdr-benchmarks.json`): CC BY 4.0.
+
+## Live AI Agent & Protocol Endpoints
+
+Zero-authentication, read-only endpoints live on `https://vendorparity.com` for VendorParity enterprise CCaaS, MDR & colocation TCO models:
+
+| Protocol | Endpoint | Notes |
+|---|---|---|
+| **Remote MCP** (Streamable HTTP) | `https://vendorparity.com/mcp` | JSON-RPC `initialize`, `tools/list`, `tools/call` (`/.well-known/mcp.json`) |
+| **Microsoft NLWeb v0.5** | `https://vendorparity.com/ask?query=...` | Natural-language retrieval returning Schema.org JSON |
+| **Google A2A Agent Card** | `https://vendorparity.com/.well-known/agent-card.json` | Machine-readable agent capabilities & skills |
+| **Edge Markdown** | `Accept: text/markdown` or `?format=md` | Clean token-counted markdown with `x-markdown-tokens` header |
