@@ -1,0 +1,11 @@
+category,vendor,pricing_model,published_entry_or_basis,modeled_total_low_or_byoc_usd,modeled_total_high_or_bundled_usd,non_seat_share_pct,horizon,source_url
+CCaaS,Amazon Connect,Usage-Based,$0/seat ($0.018/min voice),614780,674180,45%,36 months (100 agents),https://vendorparity.com/pricing/amazon-connect/
+CCaaS,Genesys Cloud CX (CX 3),Named Seats,$155/named/mo + AI tokens,804640,869800,42%,36 months (100 agents),https://vendorparity.com/pricing/genesys-cloud-cx/
+CCaaS,Five9 (Concurrent Omni),Concurrent Seats,$159 Core / ~$219 Omni (50-seat min),851600,911240,41%,36 months (100 agents @ 70% peak),https://vendorparity.com/pricing/five9/
+CCaaS,Talkdesk (Elite + WFM),Named Seats,$165/named/mo,958700,1020260,48%,36 months (100 agents),https://vendorparity.com/pricing/talkdesk/
+CCaaS,NICE CXone (Core),Named Seats,$209/named/mo + $0.25/AI session,1229620,1290220,48%,36 months (100 agents),https://vendorparity.com/pricing/nice-cxone/
+MDR,Sophos MDR Complete,Per-Endpoint + Server,Modeled channel market range,28417,36167,N/A,Annual (250 endpoints + 38 servers),https://vendorparity.com/pricing/sophos-mdr/
+MDR,Expel MDR (BYO Defender),BYO-Tech API / Asset,Modeled enterprise range,51136,67784,N/A,Annual (250 endpoints + 38 servers),https://vendorparity.com/pricing/expel-mdr/
+MDR,Arctic Wolf MDR,Per-User + Sensor + SIEM,Modeled enterprise range,56900,75426,N/A,Annual (250 endpoints + 38 servers),https://vendorparity.com/pricing/arctic-wolf/
+MDR,CrowdStrike Falcon Complete,Turnkey EDR + 24/7 MDR,Modeled enterprise range,58125,78639,N/A,Annual (250 endpoints + 38 servers),https://vendorparity.com/pricing/crowdstrike-falcon-complete/
+In-House SOC,In-House 24/7 SOC (6 FTE),U.S. BLS Median + 28% + SIEM,"$124,910 BLS median x 6 FTE",949248,1160192,N/A,Annual (24/7 staffing floor),https://vendorparity.com/compare/in-house-soc-vs-mdr/
