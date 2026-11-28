@@ -1,0 +1,14 @@
+Category,Criterion,Weight_Points,Vendor_A_Score_0_to_5,Vendor_B_Score_0_to_5,Vendor_C_Score_0_to_5,Mandatory_Verification_Evidence
+36-Month Normalized TCO,Base Seat or Endpoint Software Cost (Net of Multi-Year Discount),15,,,,Itemized order form unit rate x 36 months
+36-Month Normalized TCO,Telecom / BYOC SIP / Sensor Hardware / Cross-Connect Costs,10,,,,Mock monthly invoice incl. FCC USF & E911 or sensor fees
+36-Month Normalized TCO,Implementation & Onboarding Fixed-Fee NRC,5,,,,Fixed milestone SOW cap (no open T&M)
+36-Month Normalized TCO,Minimum Seat / Endpoint / Asset Commitment Floor,5,,,,Written confirmation of minimum floor & flex-down rights
+Architecture & SLA,Native CRM / EHR / Existing EDR Integration (No Double-Spend),10,,,,Live technical proof against existing Defender/CrowdStrike/CRM
+Architecture & SLA,Verified Uptime (99.99%) or MDR MTTC Containment SLA (<15 min),10,,,,Contractual SLA credit & termination-for-cause table
+Architecture & SLA,Compliance Attestations (HIPAA BAA 45 CFR 164.504 / SOC 2 / PCI),5,,,,Signed BAA template & current SOC 2 Type II report
+Usage & Overage Clarity,AI Virtual Agent / Copilot Token & Session Overage Rate Card,10,,,,Hard per-session or token overage rate + pool rollover rules
+Usage & Overage Clarity,SIEM Log Ingestion GB/Day & 365-Day Retention Ceiling,10,,,,Written per-GB overage cap & 365-day storage pricing
+MSA Contract Redlines,Auto-Renewal Notice Window (<= 30 Days & No Evergreen Lock-In),5,,,,Redlined MSA Term & Renewal clause
+MSA Contract Redlines,Annual Renewal Uplift Cap (<= 3% to 5% Maximum),5,,,,Written CPI / uplift ceiling across renewal periods
+MSA Contract Redlines,Annual Seat / Endpoint True-Down Flexibility (15% to 20%),5,,,,Written annual reduction allowance after Month 12
+MSA Contract Redlines,Zero-Cost Data / Recording / Log Export & LNP Porting Cooperation,5,,,,Written exit export SLA & FCC 47 CFR 52.35 porting clause
