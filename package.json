@@ -1,0 +1,16 @@
+{
+  "name": "vendorparity-tco-kit",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency CLI and 2026 open benchmark dataset for modeling enterprise CCaaS (Five9, Genesys, NICE, Talkdesk, Amazon Connect) and MDR vs. 24/7 In-House SOC TCO — by VendorParity.com.",
+  "bin": {
+    "vendorparity-tco": "./bin/vendorparity-tco.mjs"
+  },
+  "keywords": ["ccaas", "mdr", "tco", "five9", "genesys", "nice-cxone", "arctic-wolf", "crowdstrike", "mcp", "procurement"],
+  "homepage": "https://vendorparity.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/farhanmunshi-ops/vendorparity-tco-kit.git"
+  },
+  "license": "MIT"
+}

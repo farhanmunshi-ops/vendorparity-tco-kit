@@ -1,0 +1,130 @@
+{
+  "dataset": "2026 Enterprise CCaaS & MDR Total Cost Benchmark: Sticker Price vs. True Invoice",
+  "publisher": "VendorParity Research",
+  "url": "https://vendorparity.com/research/",
+  "published": "2026-11-27",
+  "license": "CC BY 4.0 (attribution to VendorParity.com)",
+  "methodology": "Combines 2026 published vendor list pricing (Five9, Genesys, NICE, Talkdesk, Amazon Connect, RingCentral) with standardized VendorParity 36-month enterprise invoice models (telecom minutes, AI session/token metering, implementation services) and U.S. BLS Information Security Analyst wage baselines for in-house 24/7 SOC benchmarking.",
+  "ccaas_reference_scenario_100_agents": {
+    "assumptions": {
+      "totalAgents": 100,
+      "peakConcurrentPct": 70,
+      "tier": "omni_wfm",
+      "monthlyVoiceMinutes": 220000,
+      "monthlyAiInteractions": 45000,
+      "termMonths": 36,
+      "carrierMode": "bundled"
+    },
+    "vendors": [
+      {
+        "vendor": "Five9",
+        "billingModel": "Concurrent (70 billed seats)",
+        "publishedEntryListUsd": 159,
+        "modeled3YearTotalBundledUsd": 911240,
+        "modeled3YearTotalByocUsd": 851600,
+        "nonSeatFeeSharePct": 41,
+        "keyRisk": "50-seat commercial minimum and bundled carrier markup"
+      },
+      {
+        "vendor": "Genesys Cloud CX",
+        "billingModel": "Named (100 billed seats, CX 3)",
+        "publishedEntryListUsd": 155,
+        "modeled3YearTotalBundledUsd": 869800,
+        "modeled3YearTotalByocUsd": 804640,
+        "nonSeatFeeSharePct": 42,
+        "keyRisk": "AI Experience Token overages above included tier bucket"
+      },
+      {
+        "vendor": "NICE CXone Mpower",
+        "billingModel": "Named (100 billed seats, Core)",
+        "publishedEntryListUsd": 209,
+        "modeled3YearTotalBundledUsd": 1290220,
+        "modeled3YearTotalByocUsd": 1229620,
+        "nonSeatFeeSharePct": 48,
+        "keyRisk": "$0.25/session AI metering and 15%-25% Year 1 PS implementation"
+      },
+      {
+        "vendor": "Talkdesk CX Cloud",
+        "billingModel": "Named (100 billed seats, Elite+WFM)",
+        "publishedEntryListUsd": 165,
+        "modeled3YearTotalBundledUsd": 1020260,
+        "modeled3YearTotalByocUsd": 958700,
+        "nonSeatFeeSharePct": 48,
+        "keyRisk": "AI Copilot/Autopilot add-on stacking beyond Elite sticker price"
+      },
+      {
+        "vendor": "Amazon Connect",
+        "billingModel": "Usage-Based ($0.018/min + AWS ops)",
+        "publishedEntryListUsd": 0,
+        "modeled3YearTotalBundledUsd": 674180,
+        "modeled3YearTotalByocUsd": 614780,
+        "nonSeatFeeSharePct": 45,
+        "keyRisk": "Unbudgeted internal AWS Lambda/DevOps engineering FTE cost"
+      }
+    ]
+  },
+  "mdr_reference_scenario_250_endpoints": {
+    "assumptions": {
+      "endpoints": 250,
+      "serversAndCloudWorkloads": 38,
+      "logRetentionDays": 90,
+      "compliance": "soc2_iso",
+      "existingEdr": "defender_e5"
+    },
+    "providers": [
+      {
+        "provider": "Sophos MDR Complete",
+        "pricingBasis": "Modeled market range",
+        "annualMidpointUsd": 32292,
+        "annualRangeLowUsd": 28417,
+        "annualRangeHighUsd": 36167,
+        "effectivePerEndpointMonthUsd": 10.76
+      },
+      {
+        "provider": "Expel MDR",
+        "pricingBasis": "Modeled market range (BYO Defender E5)",
+        "annualMidpointUsd": 59460,
+        "annualRangeLowUsd": 51136,
+        "annualRangeHighUsd": 67784,
+        "effectivePerEndpointMonthUsd": 19.82
+      },
+      {
+        "provider": "Arctic Wolf MDR",
+        "pricingBasis": "Modeled market range (with sensors)",
+        "annualMidpointUsd": 66163,
+        "annualRangeLowUsd": 56900,
+        "annualRangeHighUsd": 75426,
+        "effectivePerEndpointMonthUsd": 22.05
+      },
+      {
+        "provider": "CrowdStrike Falcon Complete",
+        "pricingBasis": "Modeled market range (includes Falcon EDR)",
+        "annualMidpointUsd": 68382,
+        "annualRangeLowUsd": 58125,
+        "annualRangeHighUsd": 78639,
+        "effectivePerEndpointMonthUsd": 22.79
+      },
+      {
+        "provider": "In-House 24/7 SOC Benchmark",
+        "pricingBasis": "6 FTE BLS median ($125k + 28% burden) + SIEM/EDR",
+        "annualMidpointUsd": 1054720,
+        "annualRangeLowUsd": 949248,
+        "annualRangeHighUsd": 1160192,
+        "effectivePerEndpointMonthUsd": 351.57
+      }
+    ]
+  },
+  "sources": [
+    "https://www.five9.com/products/pricing",
+    "https://www.genesys.com/pricing",
+    "https://www.nice.com/websites/cxone-pricing/",
+    "https://www.talkdesk.com/pricing/",
+    "https://aws.amazon.com/connect/pricing/",
+    "https://www.ringcentral.com/ringcx/pricing.html",
+    "https://arcticwolf.com/solutions/managed-detection-and-response/",
+    "https://www.crowdstrike.com/en-us/platform/falcon-complete-mdr/",
+    "https://expel.com/services/managed-detection-and-response/",
+    "https://www.sophos.com/en-us/products/managed-detection-and-response",
+    "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm"
+  ]
+}
